@@ -2,12 +2,12 @@ Welcome to the factory-of-procedures-front wiki!
 
 ## Coding Standards
 
-Summary of coding standards (Java): /factory-of-procedures-front/wiki/BackendCodingStandards
+Summary of coding standards (Java): [BackendCodingStandards]/factory-of-procedures-front/wiki/BackendCodingStandards
 
 ## Logging
 
-Summary of logging standards: /factory-of-procedures-front/wiki/BackendLogging
+Summary of logging standards: [BackendLogging]/factory-of-procedures-front/wiki/BackendLogging
 
 ## Exceptions
 
-Summary of Exceptions definitions: /factory-of-procedures-front/wiki/BackendExceptions
+Summary of Exceptions definitions: [BackendExceptions]/factory-of-procedures-front/wiki/BackendExceptions
