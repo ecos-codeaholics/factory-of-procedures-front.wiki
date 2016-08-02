@@ -2,12 +2,12 @@ Welcome to the factory-of-procedures-front wiki!
 
 ## Coding Standards
 
-Summary of coding standards (Angular): [FrontCodingStandards](/factory-of-procedures-front/wiki/FrontCodingStandards)
+Summary of coding standards (Angular): [FrontCodingStandards](/ecos-codeaholics/factory-of-procedures-front/wiki/FrontCodingStandards)
 
 ## Logging
 
-Summary of logging standards: [FrontLogging](/factory-of-procedures-front/wiki/FrontLogging)
+Summary of logging standards: [FrontLogging]()
 
 ## Exceptions
 
-Summary of Exceptions definitions: [FrontExceptions](/factory-of-procedures-front/wiki/FrontExceptions)
+Summary of Exceptions definitions: [FrontExceptions]()
