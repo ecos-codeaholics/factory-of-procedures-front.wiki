@@ -9,5 +9,6 @@ Most of the style guidelines can be found in the official [Angular2 documentatio
 * Transversal components can live inside common directory
 
 **TODO:** Insert functional model diagram.
+
 **TODO:** Make a tree description.
 
